@@ -49,6 +49,10 @@
     <div class="quick-links" style="margin-top: 32px">
       <h3>快捷操作</h3>
       <div class="link-grid">
+        <a href="/proxy" class="quick-link-card quick-link-feature" data-testid="overview-proxy-entry">
+          <strong>代巡凭据 · 离线核销</strong>
+          <span>按区域班段授权、一名额一站、重复签号幂等、双机对账与授权追溯</span>
+        </a>
         <a href="/dashboard" class="quick-link-card">
           <strong>巡检看板</strong>
           <span>跨模块进度监控与告警</span>

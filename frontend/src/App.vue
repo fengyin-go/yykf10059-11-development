@@ -9,7 +9,10 @@
         <RouterLink to="/dashboard" class="nav-item nav-highlight">
           巡检看板
         </RouterLink>
-        <RouterLink v-for="item in navModules" :key="item.path" :to="item.path" class="nav-item">
+        <RouterLink to="/proxy" class="nav-item nav-highlight nav-proxy" data-testid="nav-proxy">
+          代巡核销
+        </RouterLink>
+        <RouterLink v-for="item in navModules" :key="item.path" :to="item.path" class="nav-item" :data-testid="`nav-${item.path.replace(/^\//, '')}`">
           {{ item.label }}
         </RouterLink>
         <div class="nav-divider"></div>
